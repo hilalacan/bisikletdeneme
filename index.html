@@ -1,59 +1,84 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ücret Tarifesi</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Müzik Kutusu</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="ust">
-  <a class="logo" href="index.html">🚲 Kent Bisiklet</a>
-  <nav>
-    <a href="index.html">Ana Sayfa</a><a href="kart.html">Kart Sorgula</a>
-    <a href="kiralama.html">Kiralama</a><a href="iade.html">Bisiklet İade</a>
-    <a href="istasyonlar.html">İstasyonlar</a><a class="aktif" href="ucretler.html">Ücretler</a>
-  </nav>
-</header>
-<main>
-  <div class="sayfa-baslik">
-    <span class="etiket">ÜCRETLENDİRME</span>
-    <h1>Ücret Tarifesi</h1>
-    <p>Bisiklet kullanım süresine göre uygulanan ücretler.</p>
-  </div>
 
-  <section class="kartlar">
-    <article class="bilgi-karti">
-      <span class="etiket">İLK KULLANIM</span>
-      <p class="ucret">15 TL</p>
-      <h3>İlk 30 dakika</h3>
-    </article>
-    <article class="bilgi-karti">
-      <span class="etiket">EK KULLANIM</span>
-      <p class="ucret">7 TL</p>
-      <h3>Her sonraki 15 dakika</h3>
-    </article>
-    <article class="bilgi-karti">
-      <span class="etiket">KİRALAMA ŞARTI</span>
-      <p class="ucret">20 TL</p>
-      <h3>Minimum bakiye</h3>
-    </article>
-  </section>
+    <header>
+        <div class="logo">♪ Müzik Kutusu</div>
 
-  <section class="panel">
-    <h2>Örnek Ücret Hesaplama</h2>
-    <table class="tablo">
-      <tr><th>Kullanım süresi</th><th>Toplam ücret</th></tr>
-      <tr><td>30 dakika</td><td>15 TL</td></tr>
-      <tr><td>45 dakika</td><td>22 TL</td></tr>
-      <tr><td>60 dakika</td><td>29 TL</td></tr>
-      <tr><td>70 dakika</td><td>36 TL</td></tr>
-    </table>
-    <div class="bilgi-notu">
-      İlk 30 dakika 15 TL'dir. Sonraki sürelerde her 15 dakikalık bölüm için 7 TL eklenir. Eksik kalan süre de bir sonraki 15 dakikaya yuvarlanır.
-    </div>
-  </section>
-</main>
-<footer>© 2026 Kent Bisiklet Kiralama</footer>
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="muzikler.html">Müzikler</a>
+            <a href="sanatcilar.html">Sanatçılar</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="iletisim.html">İletişim</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="tag">MÜZİĞİN ADRESİ</span>
+                <h1>Her nota bir hikâye,<br>her şarkı bir duygu.</h1>
+                <p>
+                    Sevdiğin müzikleri keşfet, yeni sanatçılarla tanış
+                    ve müziğin dünyasına adım at.
+                </p>
+                <a href="muzikler.html" class="main-button">
+                    Müzikleri Keşfet →
+                </a>
+            </div>
+        </section>
+
+        <section class="categories">
+            <h2>Müzik Dünyasını Keşfet</h2>
+            <p class="section-description">
+                Farklı türler, farklı sanatçılar ve sınırsız müzik.
+            </p>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-icon">🎵</div>
+                    <h3>Pop Müzik</h3>
+                    <p>En sevilen pop şarkılarını keşfet.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🎸</div>
+                    <h3>Rock Müzik</h3>
+                    <p>Ritmi ve enerjiyi hisset.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🎹</div>
+                    <h3>Klasik Müzik</h3>
+                    <p>Melodilerin büyülü dünyasına gir.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-preview">
+            <h2>Müziğin Birleştirici Gücü</h2>
+            <p>
+                Müzik Kutusu, müzikseverlerin farklı müzik türlerini
+                tanıması ve yeni sanatçılar keşfetmesi için hazırlanmış
+                bir platformdur.
+            </p>
+            <a href="hakkimizda.html" class="secondary-button">
+                Daha Fazla Bilgi
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Müzik Kutusu | Tüm hakları saklıdır.</p>
+    </footer>
+
 </body>
 </html>
