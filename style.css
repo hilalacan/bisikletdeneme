@@ -1,48 +1,179 @@
+
 :root {
-    --primary: #2563EB;
+    --blue: #2563EB;
     --dark-blue: #173B70;
     --light-blue: #DBEAFE;
-    --white: #FFFFFF;
     --cream: #FFF8E7;
+    --white: #FFFFFF;
     --text: #1E293B;
-    --light-gray: #F1F5F9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-    background-color: var(--white);
+    font-family: Arial, sans-serif;
+    background: var(--white);
     color: var(--text);
 }
 
 header {
-    background-color: var(--dark-blue);
-    color: var(--white);
+    background: var(--dark-blue);
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
 }
 
 nav a {
-    color: var(--white);
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
 }
 
-button {
-    background-color: var(--primary);
-    color: var(--white);
-    border: none;
+nav a:hover {
+    color: var(--cream);
+}
+
+.hero {
+    background: linear-gradient(120deg, #DBEAFE, #FFF8E7);
+    padding: 110px 10%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: var(--blue);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: var(--dark-blue);
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.main-button, .secondary-button {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 14px 25px;
     border-radius: 8px;
+    text-decoration: none;
 }
 
-button:hover {
-    background-color: var(--dark-blue);
+.main-button:hover, .secondary-button:hover {
+    background: var(--dark-blue);
 }
 
-section {
-    background-color: var(--light-blue);
+.categories {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.categories h2, .about-preview h2 {
+    color: var(--dark-blue);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #64748B;
+    margin-bottom: 40px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
 .card {
-    background-color: var(--white);
-    border-radius: 12px;
+    padding: 35px 25px;
+    background: var(--light-blue);
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--dark-blue);
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.about-preview {
+    background: var(--cream);
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about-preview p {
+    max-width: 700px;
+    margin: 20px auto 30px;
+    line-height: 1.8;
 }
 
 footer {
-    background-color: var(--dark-blue);
-    color: var(--white);
+    background: var(--dark-blue);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
 }
