@@ -1,0 +1,1510 @@
+/* =================================
+   PEDALKENT - TASARIM AYARLARI
+================================= */
+
+:root {
+    --navy: #142D4E;
+    --blue: #2878D0;
+    --blue-dark: #1D62AE;
+    --blue-light: #EAF3FC;
+    --yellow: #F5D779;
+    --yellow-light: #FFF8E5;
+    --white: #FFFFFF;
+    --background: #F6F8FC;
+    --text: #263B53;
+    --muted: #78889D;
+    --border: #E5EAF1;
+    --shadow: 0 15px 40px rgba(20, 45, 78, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: 0 auto;
+}
+
+.section {
+    padding: 105px 0;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.section-heading h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(34px, 4vw, 49px);
+    line-height: 1.13;
+    letter-spacing: -1.7px;
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.section-heading h2 span,
+.about-text .text-link {
+    color: var(--blue);
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 35px;
+    margin-bottom: 48px;
+}
+
+.section-intro {
+    max-width: 350px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =================================
+   ÜST MENÜ
+================================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-container {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -1px;
+}
+
+.logo-icon {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    background: var(--blue);
+    color: var(--white);
+    font-size: 21px;
+}
+
+.logo-light {
+    color: var(--blue);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #63738A;
+    transition: 0.25s;
+}
+
+.nav a:hover {
+    color: var(--blue);
+}
+
+.nav-button {
+    background: var(--navy);
+    color: var(--white);
+    padding: 12px 19px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.nav-button:hover {
+    background: var(--blue);
+}
+
+.nav-button span {
+    margin-left: 7px;
+}
+
+
+/* =================================
+   BUTONLAR
+================================= */
+
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 23px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.button-primary {
+    background: var(--blue);
+    color: var(--white);
+    box-shadow: 0 8px 18px rgba(40, 120, 208, 0.18);
+}
+
+.button-primary:hover {
+    background: var(--blue-dark);
+    transform: translateY(-3px);
+}
+
+.button-outline {
+    border: 1px solid #D5DFEB;
+    color: var(--navy);
+    background: var(--white);
+}
+
+.button-outline:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+}
+
+.button-dark {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.button-dark:hover {
+    background: var(--blue);
+}
+
+.button-yellow {
+    background: var(--yellow);
+    color: var(--navy);
+}
+
+.button-yellow:hover {
+    background: #FFE69B;
+    transform: translateY(-3px);
+}
+
+.full-button {
+    width: 100%;
+}
+
+
+/* =================================
+   ANA SAYFA / HERO
+================================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 35%, #D9EAFB 0, transparent 30%),
+        linear-gradient(115deg, #F8FAFD 0%, #EDF5FC 100%);
+    padding: 85px 0 75px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    min-height: 475px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--blue);
+    background: var(--white);
+    padding: 9px 13px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(20, 45, 78, 0.05);
+}
+
+.live-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #40B88A;
+}
+
+.hero h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(48px, 6vw, 73px);
+    font-weight: 800;
+    line-height: 0.99;
+    letter-spacing: -3.8px;
+    color: var(--navy);
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-description {
+    max-width: 450px;
+    margin: 25px 0;
+    color: #718197;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-note {
+    margin-top: 30px;
+    color: #78889D;
+    font-size: 12px;
+}
+
+.hero-note span {
+    color: var(--blue);
+    margin-right: 6px;
+}
+
+.hero-visual {
+    position: relative;
+    min-height: 430px;
+    display: grid;
+    place-items: center;
+}
+
+.visual-circle {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 340px;
+    height: 340px;
+    background: #D7E9FA;
+}
+
+.circle-two {
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(40, 120, 208, 0.18);
+}
+
+.bike-illustration {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    text-align: center;
+}
+
+.bike-sun {
+    position: absolute;
+    top: -70px;
+    right: 17%;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: var(--yellow);
+    opacity: 0.9;
+}
+
+.bike-symbol {
+    position: relative;
+    font-size: clamp(125px, 18vw, 205px);
+    filter: drop-shadow(0 17px 13px rgba(20, 45, 78, 0.12));
+    transform: rotate(-5deg);
+}
+
+.bike-caption {
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 800;
+    color: var(--blue);
+}
+
+.visual-label {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    background: var(--white);
+    padding: 13px 16px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.label-top {
+    top: 35px;
+    left: -5px;
+}
+
+.label-bottom {
+    bottom: 38px;
+    right: -5px;
+}
+
+.label-icon {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--blue-light);
+    color: var(--blue);
+    font-size: 20px;
+}
+
+.yellow-icon {
+    background: var(--yellow-light);
+    color: #B18A20;
+}
+
+.visual-label strong,
+.visual-label small {
+    display: block;
+}
+
+.visual-label strong {
+    color: var(--navy);
+    font-size: 12px;
+}
+
+.visual-label small {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.visual-number {
+    position: absolute;
+    z-index: 3;
+    top: 15px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--navy);
+}
+
+.visual-number strong {
+    font-family: 'Outfit', sans-serif;
+    font-size: 32px;
+    line-height: 1;
+}
+
+.visual-number span {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1160px;
+    margin: 45px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid #DCE6F0;
+    color: #8A9AAF;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.hero-bottom a {
+    color: var(--blue);
+}
+
+
+/* =================================
+   İSTATİSTİKLER
+================================= */
+
+.stats-section {
+    background: var(--navy);
+    padding: 28px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 8px 15px;
+    border-right: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.stat-item:last-child {
+    border: none;
+}
+
+.stat-icon {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    font-size: 19px;
+}
+
+.stat-item strong {
+    display: block;
+    color: var(--white);
+    font-family: 'Outfit', sans-serif;
+    font-size: 23px;
+    line-height: 1.2;
+}
+
+.stat-item p {
+    color: #AABBD0;
+    font-size: 10px;
+}
+
+
+/* =================================
+   HAKKIMIZDA
+================================= */
+
+.about-section {
+    background: var(--white);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.about-text p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 17px;
+}
+
+.text-link {
+    display: inline-flex;
+    gap: 12px;
+    margin-top: 12px;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.text-link span {
+    transition: 0.2s;
+}
+
+.text-link:hover span {
+    transform: translateX(5px);
+}
+
+
+/* =================================
+   NASIL ÇALIŞIR
+================================= */
+
+.steps-section {
+    background: var(--background);
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.step-card {
+    position: relative;
+    min-height: 250px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.featured-step {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: var(--white);
+}
+
+.step-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.step-number {
+    color: #A5B5C8;
+    font-family: 'Outfit', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.featured-step .step-number {
+    color: #C6E0FA;
+}
+
+.step-icon {
+    display: grid;
+    place-items: center;
+    width: 47px;
+    height: 47px;
+    background: var(--blue-light);
+    border-radius: 13px;
+    font-size: 23px;
+}
+
+.featured-step .step-icon {
+    background: rgba(255, 255, 255, 0.17);
+}
+
+.step-card h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--navy);
+}
+
+.featured-step h3 {
+    color: var(--white);
+}
+
+.step-card p {
+    color: var(--muted);
+    font-size: 12px;
+    max-width: 280px;
+}
+
+.featured-step p {
+    color: #DBEAFE;
+}
+
+.step-arrow {
+    position: absolute;
+    right: 27px;
+    bottom: 22px;
+    color: var(--blue);
+    font-size: 22px;
+}
+
+.featured-step .step-arrow {
+    color: var(--white);
+}
+
+
+/* =================================
+   ÜCRETLER
+================================= */
+
+.pricing-section {
+    background: var(--white);
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.price-card {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--white);
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.price-main {
+    background: var(--navy);
+    border-color: var(--navy);
+}
+
+.price-label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: var(--blue);
+}
+
+.price-main .price-label {
+    color: var(--yellow);
+}
+
+.price-value {
+    margin: 20px 0 7px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 51px;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--navy);
+}
+
+.price-main .price-value {
+    color: var(--white);
+}
+
+.price-value small {
+    font-size: 17px;
+}
+
+.price-card h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 17px;
+    color: var(--navy);
+}
+
+.price-main h3 {
+    color: var(--white);
+}
+
+.price-card p {
+    min-height: 44px;
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.price-main p {
+    color: #B9C9DB;
+}
+
+.price-line {
+    height: 1px;
+    background: var(--border);
+    margin: 22px 0 15px;
+}
+
+.price-main .price-line {
+    background: rgba(255, 255, 255, 0.17);
+}
+
+.price-detail {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.price-main .price-detail {
+    color: var(--yellow);
+}
+
+.table-wrapper {
+    margin-top: 45px;
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--background);
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.table-heading .section-tag {
+    margin-bottom: 5px;
+}
+
+.table-heading h3 {
+    font-family: 'Outfit', sans-serif;
+    color: var(--navy);
+    font-size: 21px;
+}
+
+.table-badge {
+    background: var(--yellow-light);
+    color: #98751D;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.price-table th,
+.price-table td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.price-table th {
+    color: var(--muted);
+    background: #F9FAFC;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.price-table td:last-child,
+.price-table th:last-child {
+    text-align: right;
+    font-weight: 800;
+}
+
+.price-table td:last-child {
+    color: var(--blue);
+}
+
+.price-table tr:last-child td {
+    border-bottom: none;
+}
+
+.highlight-row {
+    background: var(--blue-light);
+}
+
+.table-note {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+/* =================================
+   İSTASYONLAR
+================================= */
+
+.stations-section {
+    background: var(--background);
+}
+
+.station-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.station-card {
+    position: relative;
+    padding: 23px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition: 0.25s;
+}
+
+.station-card:hover {
+    border-color: #A8CDED;
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.station-number {
+    position: absolute;
+    top: 18px;
+    right: 19px;
+    color: #C0CBD8;
+    font-family: 'Outfit', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.station-icon {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    background: var(--blue-light);
+    border-radius: 12px;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.station-card h3 {
+    color: var(--navy);
+    font-family: 'Outfit', sans-serif;
+    font-size: 17px;
+}
+
+.station-card p {
+    color: var(--muted);
+    font-size: 11px;
+    margin: 5px 0 17px;
+}
+
+.station-status {
+    display: inline-block;
+    color: var(--blue);
+    background: var(--blue-light);
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.station-note {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+/* =================================
+   KART İŞLEMLERİ
+================================= */
+
+.card-section {
+    background: var(--blue-light);
+}
+
+.card-layout {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: center;
+    gap: 90px;
+}
+
+.card-info h2 {
+    font-family: 'Outfit', sans-serif;
+    color: var(--navy);
+    font-size: clamp(37px, 4.5vw, 55px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.card-info h2 span {
+    color: var(--blue);
+}
+
+.card-info > p {
+    max-width: 440px;
+    color: #718197;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+.card-features {
+    display: grid;
+    gap: 12px;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.card-features span {
+    display: inline-grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: #D4EBDD;
+    color: #31966A;
+}
+
+.balance-panel {
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid rgba(40, 120, 208, 0.1);
+    border-radius: 17px;
+    box-shadow: var(--shadow);
+}
+
+.panel-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.panel-label {
+    color: var(--blue);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.panel-top h3 {
+    margin-top: 4px;
+    color: var(--navy);
+    font-family: 'Outfit', sans-serif;
+    font-size: 23px;
+}
+
+.panel-card-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    background: var(--yellow-light);
+    font-size: 23px;
+}
+
+label {
+    display: block;
+    margin: 16px 0 8px;
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+input,
+select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    outline: none;
+    border: 1px solid #DCE4EE;
+    border-radius: 8px;
+    background: #FBFCFE;
+    color: var(--text);
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+input::placeholder {
+    color: #AAB5C3;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(40, 120, 208, 0.1);
+}
+
+.balance-panel .button {
+    margin-top: 20px;
+}
+
+.panel-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+    margin-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.panel-bottom strong {
+    color: var(--blue);
+    font-size: 14px;
+}
+
+
+/* =================================
+   KİRALAMA VE İADE
+================================= */
+
+.rental-section {
+    background: var(--white);
+}
+
+.rental-section > .container > .section-heading {
+    margin-bottom: 40px;
+}
+
+.rental-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.rental-card {
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--background);
+}
+
+.return-card {
+    background: var(--yellow-light);
+    border-color: #F0E5C6;
+}
+
+.rental-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    background: var(--blue-light);
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.return-card .rental-icon {
+    background: #F8EDC9;
+}
+
+.rental-card h3 {
+    color: var(--navy);
+    font-family: 'Outfit', sans-serif;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.rental-card > p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.rental-card .button {
+    margin-top: 20px;
+}
+
+
+/* =================================
+   SON ÇAĞRI
+================================= */
+
+.final-cta {
+    padding: 65px 0;
+    background:
+        radial-gradient(circle at 80% 10%, rgba(255, 255, 255, 0.12), transparent 30%),
+        var(--navy);
+}
+
+.cta-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.cta-content .section-tag {
+    color: var(--yellow);
+}
+
+.cta-content h2 {
+    color: var(--white);
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.15;
+}
+
+.cta-content p {
+    color: #B8C8DB;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* =================================
+   ALT BİLGİ
+================================= */
+
+.footer {
+    background: #0E223D;
+    color: var(--white);
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 40px;
+    padding-top: 55px;
+    padding-bottom: 45px;
+}
+
+.footer-logo {
+    color: var(--white);
+}
+
+.footer-brand p,
+.footer-contact p,
+.footer-contact span {
+    display: block;
+    margin-top: 14px;
+    color: #9DADC0;
+    font-size: 11px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.footer-links strong,
+.footer-contact strong {
+    color: var(--white);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    color: #9DADC0;
+    font-size: 11px;
+    transition: 0.2s;
+}
+
+.footer-links a:hover {
+    color: var(--yellow);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding: 19px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    color: #8192A8;
+    font-size: 10px;
+}
+
+.footer-bottom a {
+    color: var(--yellow);
+}
+
+
+/* =================================
+   TELEFON VE TABLET UYUMU
+================================= */
+
+@media (max-width: 900px) {
+
+    .nav {
+        gap: 14px;
+    }
+
+    .nav a {
+        font-size: 11px;
+    }
+
+    .hero-grid {
+        gap: 15px;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .circle-one {
+        width: 280px;
+        height: 280px;
+    }
+
+    .circle-two {
+        width: 220px;
+        height: 220px;
+    }
+
+    .station-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-layout {
+        gap: 35px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .nav-container {
+        min-height: auto;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        padding: 8px 0 3px;
+        gap: 22px;
+    }
+
+    .nav a {
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .nav-button {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding-top: 55px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 53px;
+        letter-spacing: -2.5px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-visual {
+        min-height: 340px;
+        margin-top: 10px;
+    }
+
+    .circle-one {
+        width: 265px;
+        height: 265px;
+    }
+
+    .circle-two {
+        width: 205px;
+        height: 205px;
+    }
+
+    .bike-symbol {
+        font-size: 150px;
+    }
+
+    .label-top {
+        left: 0;
+        top: 10px;
+    }
+
+    .label-bottom {
+        right: 0;
+        bottom: 10px;
+    }
+
+    .visual-number {
+        right: 8px;
+        top: 0;
+    }
+
+    .hero-bottom {
+        margin-top: 25px;
+        font-size: 8px;
+    }
+
+    .hero-bottom span:nth-child(2) {
+        display: none;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 22px;
+    }
+
+    .stat-item {
+        justify-content: flex-start;
+        border-right: none;
+        padding: 5px;
+    }
+
+    .stat-item strong {
+        font-size: 20px;
+    }
+
+    .section-top {
+        display: block;
+        margin-bottom: 30px;
+    }
+
+    .section-intro {
+        margin-top: 17px;
+    }
+
+    .about-grid,
+    .card-layout,
+    .rental-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .steps-grid,
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-card {
+        min-height: 220px;
+    }
+
+    .price-card {
+        padding: 25px;
+    }
+
+    .table-wrapper {
+        padding: 18px;
+        margin-top: 30px;
+    }
+
+    .table-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .price-table th,
+    .price-table td {
+        padding: 13px 10px;
+        font-size: 12px;
+    }
+
+    .station-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .station-card {
+        padding: 16px;
+    }
+
+    .station-card h3 {
+        font-size: 15px;
+    }
+
+    .station-card p {
+        font-size: 10px;
+    }
+
+    .card-layout {
+        gap: 25px;
+    }
+
+    .balance-panel,
+    .rental-card {
+        padding: 22px;
+    }
+
+    .cta-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+    }
+
+    .footer-bottom {
+        gap: 15px;
+        font-size: 9px;
+    }
+}
+
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .station-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons .button {
+        width: 100%;
+    }
+}
