@@ -1,84 +1,110 @@
-
+```html
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Müzik Kutusu</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kent Bisiklet Kiralama</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <div class="logo">♪ Müzik Kutusu</div>
+<header class="ust">
+  <a class="logo" href="index.html">🚲 Kent Bisiklet</a>
+  <nav>
+    <a class="aktif" href="index.html">Ana Sayfa</a>
+    <a href="kart.html">Kart Sorgula</a>
+    <a href="kiralama.html">Kiralama</a>
+    <a href="iade.html">Bisiklet İade</a>
+    <a href="istasyonlar.html">İstasyonlar</a>
+    <a href="ucretler.html">Ücretler</a>
+  </nav>
+</header>
 
-        <nav>
-            <a href="index.html">Ana Sayfa</a>
-            <a href="muzikler.html">Müzikler</a>
-            <a href="sanatcilar.html">Sanatçılar</a>
-            <a href="hakkimizda.html">Hakkımızda</a>
-            <a href="iletisim.html">İletişim</a>
-        </nav>
-    </header>
+<main>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <span class="tag">MÜZİĞİN ADRESİ</span>
-                <h1>Her nota bir hikâye,<br>her şarkı bir duygu.</h1>
-                <p>
-                    Sevdiğin müzikleri keşfet, yeni sanatçılarla tanış
-                    ve müziğin dünyasına adım at.
-                </p>
-                <a href="muzikler.html" class="main-button">
-                    Müzikleri Keşfet →
-                </a>
-            </div>
-        </section>
+  <section class="hero">
+    <div>
+      <span class="etiket">ŞEHİR İÇİ ULAŞIM</span>
+      <h1>Şehrini keşfet,<br>pedallarınla özgürleş.</h1>
+      <p>
+        Kent Bisiklet Kiralama sistemiyle bisikletini kolayca kirala,
+        şehrin tadını çıkar.
+      </p>
+      <a class="buton" href="kiralama.html">Bisiklet Kirala</a>
+    </div>
 
-        <section class="categories">
-            <h2>Müzik Dünyasını Keşfet</h2>
-            <p class="section-description">
-                Farklı türler, farklı sanatçılar ve sınırsız müzik.
-            </p>
+    <div class="hero-kutu">🚲</div>
+  </section>
 
-            <div class="card-container">
-                <div class="card">
-                    <div class="card-icon">🎵</div>
-                    <h3>Pop Müzik</h3>
-                    <p>En sevilen pop şarkılarını keşfet.</p>
-                </div>
+  <section class="istatistikler">
 
-                <div class="card">
-                    <div class="card-icon">🎸</div>
-                    <h3>Rock Müzik</h3>
-                    <p>Ritmi ve enerjiyi hisset.</p>
-                </div>
+    <div class="istatistik">
+      <span>🚉</span>
+      <strong>8</strong>
+      <p>Bisiklet İstasyonu</p>
+    </div>
 
-                <div class="card">
-                    <div class="card-icon">🎹</div>
-                    <h3>Klasik Müzik</h3>
-                    <p>Melodilerin büyülü dünyasına gir.</p>
-                </div>
-            </div>
-        </section>
+    <div class="istatistik">
+      <span>🚲</span>
+      <strong>150</strong>
+      <p>Toplam Bisiklet</p>
+    </div>
 
-        <section class="about-preview">
-            <h2>Müziğin Birleştirici Gücü</h2>
-            <p>
-                Müzik Kutusu, müzikseverlerin farklı müzik türlerini
-                tanıması ve yeni sanatçılar keşfetmesi için hazırlanmış
-                bir platformdur.
-            </p>
-            <a href="hakkimizda.html" class="secondary-button">
-                Daha Fazla Bilgi
-            </a>
-        </section>
-    </main>
+    <div class="istatistik">
+      <span>💳</span>
+      <strong>20 TL</strong>
+      <p>Minimum Bakiye</p>
+    </div>
 
-    <footer>
-        <p>© 2026 Müzik Kutusu | Tüm hakları saklıdır.</p>
-    </footer>
+  </section>
+
+  <section class="bolum">
+
+    <div class="bolum-baslik">
+      <span class="etiket">KOLAY VE HIZLI</span>
+      <h2>Nasıl çalışır?</h2>
+      <p>Üç basit adımda bisiklet kiralama deneyimi.</p>
+    </div>
+
+    <div class="kartlar">
+
+      <article class="bilgi-karti">
+        <span>01</span>
+        <h3>Kartını Sorgula</h3>
+        <p>Kart numaranı girerek bakiyeni kontrol et.</p>
+      </article>
+
+      <article class="bilgi-karti">
+        <span>02</span>
+        <h3>Bisikletini Kirala</h3>
+        <p>Bakiyen uygunsa kiralama işlemini başlat.</p>
+      </article>
+
+      <article class="bilgi-karti">
+        <span>03</span>
+        <h3>Bisikletini İade Et</h3>
+        <p>Bisikletini teslim et ve kullanım ücretini öğren.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="alt-cagri">
+    <div>
+      <h2>Yolculuğa hazır mısın?</h2>
+      <p>Kartını sorgula ve hemen keşfetmeye başla.</p>
+    </div>
+    <a class="buton" href="kart.html">Kart Sorgula</a>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Kent Bisiklet Kiralama
+  <p>Şehir senin, yol senin.</p>
+</footer>
 
 </body>
 </html>
+```
