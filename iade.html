@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bisiklet İade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+  <a class="logo" href="index.html">🚲 Kent Bisiklet</a>
+  <nav>
+    <a href="index.html">Ana Sayfa</a><a href="kart.html">Kart Sorgula</a>
+    <a href="kiralama.html">Kiralama</a><a class="aktif" href="iade.html">Bisiklet İade</a>
+    <a href="istasyonlar.html">İstasyonlar</a><a href="ucretler.html">Ücretler</a>
+  </nav>
+</header>
+<main>
+  <div class="sayfa-baslik">
+    <span class="etiket">İADE İŞLEMİ</span>
+    <h1>Bisiklet İade</h1>
+    <p>Bisikletini teslim et ve kullanım ücretini görüntüle.</p>
+  </div>
+
+  <section class="panel">
+    <h2>İade Bilgileri</h2>
+    <label for="kart">Kart Numarası</label>
+    <input id="kart" type="text" placeholder="Kart numarasını gir">
+
+    <label for="sure">Kiralama Süresi (dakika)</label>
+    <input id="sure" type="number" placeholder="Örn. 70">
+
+    <label for="istasyon">İade Edilecek İstasyon</label>
+    <select id="istasyon">
+      <option>İstasyon 1</option><option>İstasyon 2</option>
+      <option>İstasyon 3</option><option>İstasyon 4</option>
+      <option>İstasyon 5</option><option>İstasyon 6</option>
+      <option>İstasyon 7</option><option>İstasyon 8</option>
+    </select>
+
+    <button class="buton">İadeyi Tamamla</button>
+  </section>
+
+  <section class="veri-karti">
+    <span class="etiket">ÖRNEK ÜCRET HESAPLAMASI</span>
+    <h2>70 Dakikalık Kullanım</h2>
+    <p>İlk 30 dakika: 15 TL</p>
+    <p>Sonraki 40 dakika: 3 × 7 TL</p>
+    <p class="ucret">Toplam: 36 TL</p>
+    <span class="durum">Örnek hesaplama</span>
+  </section>
+</main>
+<footer>© 2026 Kent Bisiklet Kiralama</footer>
+</body>
+</html>
